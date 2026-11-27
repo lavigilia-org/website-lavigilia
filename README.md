@@ -6,21 +6,22 @@ The public website of **La Vigilia**, an association being set up in Rome.
 
 This repository is the record of the site's publications: each commit is a published version, signed by La Vigilia. Preparatory work (drafting, reviews, trials) happens in a private repository; only the published result arrives here. A correction is made by a new publication, never by rewriting history.
 
-The site is static (HTML, CSS, a little JavaScript), with no build step, no dependency, no cookie and no analytics, and it loads no external resource (fonts are served by the site itself). Its content is in Italian, French and English.
+The site is static (HTML, CSS, a little JavaScript), with no build step, no dependency, no cookie and no analytics, and it loads no external resource (fonts are served by the site itself). Its content is in Italian and English.
 
 ```
-/              manifesto, Italian (home page)
-/fr/           manifesto, French
-/en/           manifesto, English
-/css/          stylesheet
-/js/           light/dark mode toggle
-/fonts/        EB Garamond, self-hosted
-/assets/       logos
+/                          manifesto, Italian (home page)
+/en/                       manifesto, English
+/fr/, /it/                 redirect to the home page
+/css/                      stylesheet
+/js/                       light/dark mode toggle
+/fonts/                    EB Garamond, self-hosted
+/assets/                   logos
+/robots.txt, /sitemap.xml  for search engines
 ```
 
 ## Running the site locally
 
-Internal links are absolute (`/fr/`), so the folder has to be served rather than opened as files:
+Internal links are absolute (`/en/`), so the folder has to be served rather than opened as files:
 
 ```bash
 python3 -m http.server 8000

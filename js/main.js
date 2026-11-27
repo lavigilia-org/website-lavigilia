@@ -60,7 +60,7 @@
     function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
+          entry.target.classList.remove('pending');
           observer.unobserve(entry.target);
         }
       });
@@ -68,7 +68,11 @@
     { threshold: 0.15, rootMargin: '0px 0px -60px 0px' }
   );
 
+  // Only elements still below the fold are hidden, and only by this script:
+  // without JavaScript, and in print, every section stays visible.
   document.querySelectorAll('.fade-in').forEach(function (el) {
+    if (el.getBoundingClientRect().top < window.innerHeight) return;
+    el.classList.add('pending');
     observer.observe(el);
   });
 

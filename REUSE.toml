@@ -7,7 +7,7 @@ SPDX-FileCopyrightText = "2026 La Vigilia"
 SPDX-License-Identifier = "MIT AND CC-BY-4.0"
 
 [[annotations]]
-path = ["css/**", "js/**", ".gitignore"]
+path = ["css/**", "js/**", ".gitignore", "robots.txt", "sitemap.xml"]
 SPDX-FileCopyrightText = "2026 La Vigilia"
 SPDX-License-Identifier = "MIT"
 
@@ -25,3 +25,14 @@ SPDX-License-Identifier = "OFL-1.1"
 path = ["assets/**"]
 SPDX-FileCopyrightText = "2026 La Vigilia"
 SPDX-License-Identifier = "LicenseRef-LaVigilia-Reserved"
+
+# Third-party logos, used only to link to the association's pages on these services.
+[[annotations]]
+path = ["assets/brands/github.svg"]
+SPDX-FileCopyrightText = "GitHub, Inc."
+SPDX-License-Identifier = "LicenseRef-Trademark"
+
+[[annotations]]
+path = ["assets/brands/linkedin.png"]
+SPDX-FileCopyrightText = "LinkedIn Corporation"
+SPDX-License-Identifier = "LicenseRef-Trademark"
